@@ -2,6 +2,7 @@
 
 ## [0.2.0] - 2026-12-11
 ### Added
+- Choose the app language: English, Türkçe, Deutsch, Español, Français, Português (Brasil), Русский.
 - Automatic updates from GitHub releases (Settings › About).
 - Like and mute buttons in the media notification.
 - Follow and unfollow artists; followed artists show up in the library.
