@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.2.2] - 2026-12-11
+### Changed
+- Bookmark markers on the seek bar are now small pin shapes (square head, pointed tip).
+- Bookmark chips under the seek bar take much less space.
+
 ## [0.2.1] - 2026-12-11
 ### Changed
 - The app is now called Akış Sound.
