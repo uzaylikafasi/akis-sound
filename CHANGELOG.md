@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.1] - 2026-12-11
+### Changed
+- The app is now called Akış Sound.
+- YouTube Music texts (section titles, subtitles) follow the app language.
+- Artist releases are sorted into albums and singles in every language.
+
 ## [0.2.0] - 2026-12-11
 ### Added
 - Choose the app language: English, Türkçe, Deutsch, Español, Français, Português (Brasil), Русский.

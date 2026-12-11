@@ -2,17 +2,22 @@
 
 <img src="./.github/icon.svg" alt="" width="72" height="72">
 
-<h1>Akış</h1>
+<h1>Akış Sound</h1>
 
 <p>
-  <a href="https://github.com/uzaylikafasi/akis-surumler/releases/latest">Download</a>
+  <a href="https://github.com/uzaylikafasi/akis-sound/releases/latest"><b>Download</b></a>
   ·
   <a href="./CHANGELOG.md">Changelog</a>
+  ·
+  <a href="#faq">FAQ</a>
+  ·
+  <a href="https://github.com/uzaylikafasi/akis-sound/issues">Report a bug</a>
 </p>
 
-[![Release](https://img.shields.io/github/v/release/uzaylikafasi/akis-surumler?style=flat-square&label=release)](https://github.com/uzaylikafasi/akis-surumler/releases/latest)
+[![Release](https://img.shields.io/github/v/release/uzaylikafasi/akis-sound?style=flat-square&label=release)](https://github.com/uzaylikafasi/akis-sound/releases/latest)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Downloads](https://img.shields.io/github/downloads/uzaylikafasi/akis-surumler/total?style=flat-square&label=downloads)
+![Downloads](https://img.shields.io/github/downloads/uzaylikafasi/akis-sound/total?style=flat-square&label=downloads)
+![Languages](https://img.shields.io/badge/languages-7-blue?style=flat-square)
 
 ### A clean, ad-free YouTube Music player for Android
 
@@ -23,40 +28,110 @@ Phones and tablets, one app. Synced lyrics, a real queue, an equalizer and your 
 <div align="center">
   <table>
     <tr>
-      <td colspan="3"><img alt="Now playing on a tablet" src="./.github/screenshots/tablet-2-now-playing.png"></td>
+      <td colspan="4"><img alt="Now playing on a tablet" src="./.github/screenshots/tablet-2-now-playing.png"></td>
     </tr>
     <tr>
-      <td width="33%"><img alt="Now playing" src="./.github/screenshots/phone-7-now-playing.png"></td>
-      <td width="33%"><img alt="Synced lyrics" src="./.github/screenshots/phone-10-lyrics.png"></td>
-      <td width="33%"><img alt="Album page" src="./.github/screenshots/phone-4-album.png"></td>
+      <td width="25%"><img alt="Home" src="./.github/screenshots/phone-1-home.png"></td>
+      <td width="25%"><img alt="Now playing" src="./.github/screenshots/phone-7-now-playing.png"></td>
+      <td width="25%"><img alt="Synced lyrics" src="./.github/screenshots/phone-10-lyrics.png"></td>
+      <td width="25%"><img alt="Queue" src="./.github/screenshots/phone-11-queue.png"></td>
+    </tr>
+  </table>
+</div>
+<div align="center">
+  <sub>Colors follow the cover art of what is playing. Every screen also comes in light.</sub>
+</div>
+
+## Why Akış Sound?
+
+Most YouTube Music clients either copy the official app, ads and auto-generated shelves included, or strip it down to a search box. Akış Sound sits in between: a calm, dense interface where your own listening comes first, with the features a daily music player needs and nothing that gets in the way.
+
+- **No ads, no feed.** Home shows what you actually listen to: quick picks, recently played and your likes.
+- **Works without an account.** Likes, playlists, history and stats live on the device. Sign in only if you want your YouTube Music library.
+- **Made for tablets too.** A real two-pane layout with a sidebar, not a stretched phone screen.
+
+## Features
+
+### Listening
+- Search with suggestions, filters (songs, videos, albums, artists, playlists) and recent searches.
+- Album, artist, playlist and song pages with play, shuffle and radio.
+- Gapless playback and a cache, so replays do not touch the network.
+- Endless radio: when the queue runs out, similar songs keep coming.
+- Sleep timer, bookmarks inside a song, and "play next" that goes right after the current song.
+
+### Lyrics
+- Synced lyrics that follow the song line by line, with a karaoke highlight.
+- Tap a line to jump there; nudge the timing with −/+ if it drifts.
+- Translation and romanization for lyrics in other scripts.
+- Falls back to LRCLIB when YouTube Music has no synced lyrics.
+
+### Queue
+- Drag to reorder, swipe to remove, see what already played.
+- Multi-select from any list: add to queue, play next, like, add to a playlist.
+
+### Library
+- Liked songs, playlists, albums and followed artists from your YouTube Music account.
+- Local playlists, pinned albums, artists and playlists, and offline downloads inside the app.
+- Edit your playlists: reorder, remove songs, rename, delete.
+
+### Sound
+- 10-band equalizer with presets, bass and treble.
+- Loudness normalization so every song plays at a similar level.
+- Volume boost with a limiter, for quiet recordings and weak speakers.
+- Skip silence, and SponsorBlock to skip non-music parts of videos.
+
+### Stats
+- Weekly, monthly and yearly listening stats from your own history: top songs, artists, hours and streaks.
+- Kept on your device; nothing is uploaded.
+
+### Everywhere
+- Notification with like and mute buttons, lock screen and headphone controls.
+- Android Auto: recent songs, quick picks, likes, playlists and voice search.
+- Scrobbling to Last.fm and ListenBrainz, offline plays are sent later.
+- YouTube and YouTube Music links open straight in the app.
+
+## More screenshots
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="25%"><img alt="Album" src="./.github/screenshots/phone-4-album.png"></td>
+      <td width="25%"><img alt="Artist" src="./.github/screenshots/phone-5-artist.png"></td>
+      <td width="25%"><img alt="Search" src="./.github/screenshots/phone-3-search-results.png"></td>
+      <td width="25%"><img alt="Song details" src="./.github/screenshots/phone-14-song.png"></td>
+    </tr>
+    <tr>
+      <td colspan="4"><img alt="Home on a tablet" src="./.github/screenshots/tablet-1-home.png"></td>
     </tr>
   </table>
 </div>
 
-## Features
-
-- **Everything on YouTube Music**: search with suggestions and filters, albums, artists, playlists, moods and genres.
-- **Synced lyrics** with line-by-line follow, karaoke highlight, timing offset and translation.
-- **A queue that behaves**: drag to reorder, swipe to remove, play next, endless radio when the queue runs out.
-- **Your library**: sign in to bring your liked songs, playlists, albums and followed artists; or use it without an account and keep everything on the device.
-- **Sound**: 10-band equalizer with presets, bass and treble, loudness normalization, skip silence, volume boost with a limiter.
-- **Listening stats** from your own history, kept on the device.
-- **Downloads** for offline listening inside the app.
-- **Scrobbling** to Last.fm and ListenBrainz, with offline plays sent later.
-- **SponsorBlock** to skip non-music parts.
-- **Tablet layout** with a sidebar, side-by-side lyrics and queue, and a fullscreen player.
-- **Notification controls** with like and mute buttons; Android Auto support.
-- **Automatic updates** from this page.
-- Adaptive colors taken from the cover art, dark and light themes.
-
 ## Install
 
-1. Download the latest `akis-x.y.z.apk` from [Releases](https://github.com/uzaylikafasi/akis-surumler/releases/latest).
+1. Download the latest `akis-x.y.z.apk` from [Releases](https://github.com/uzaylikafasi/akis-sound/releases/latest).
 2. Open it and allow installing from this source when Android asks.
-3. Akış checks this page for new versions and offers to update itself (Settings › About).
+3. That's it. Akış Sound checks this page for new versions and offers to update itself; you can also check by hand under Settings › About.
 
-> [!NOTE]
-> Akış is an independent project and is not affiliated with YouTube or Google.
+## Languages
+
+English, Türkçe, Deutsch, Español, Français, Português (Brasil) and Русский. Pick one under Settings › Appearance › Language, or follow the phone's language.
+
+## FAQ
+
+**Do I need a YouTube Music account?**
+No. Everything works signed out. Signing in brings your library, likes and playlists, and lets you edit them.
+
+**Does it need YouTube Music Premium?**
+No. With Premium, audio quality goes up to 256 kbps.
+
+**Can I download songs?**
+You can save songs for offline listening inside the app. They are not exported as files.
+
+**Where is my data?**
+On your phone. Stats, history, local playlists and settings never leave the device. Signing in talks only to Google's own sign-in page.
+
+**How do updates work?**
+The app looks at the latest release on this page, downloads the APK and hands it to Android's installer. You confirm the install. You can turn the automatic check off.
 
 ## Built with
 
@@ -70,6 +145,9 @@ Phones and tablets, one app. Synced lyrics, a real queue, an equalizer and your 
 | Network and images | OkHttp, Ktor, Coil |
 | Lyrics | YouTube Music, LRCLIB |
 
+> [!NOTE]
+> Akış Sound is an independent project and is not affiliated with YouTube or Google.
+
 ## Feedback
 
-Found a bug or want a feature? [Open an issue](https://github.com/uzaylikafasi/akis-surumler/issues).
+Found a bug or want a feature? [Open an issue](https://github.com/uzaylikafasi/akis-sound/issues). Settings › About › Save error log writes a log you can attach.
