@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.3.1] - 2026-12-11
+### Fixed
+- A playlist made in the app shows up in the library right away, without waiting for YouTube.
+- The playlist list refreshes on every visit, so playlists made on other devices appear too.
+
 ## [0.3.0] - 2026-12-11
 ### Added
 - Color themes: Ocean, Forest, Amethyst, Rose, Amber, Nord and Paper, picked in Settings > Appearance. Default keeps the dark, light and pure black options.
