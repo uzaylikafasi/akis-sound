@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.3.0] - 2026-12-11
+### Added
+- Color themes: Ocean, Forest, Amethyst, Rose, Amber, Nord and Paper, picked in Settings > Appearance. Default keeps the dark, light and pure black options.
+
 ## [0.2.2] - 2026-12-11
 ### Changed
 - Bookmark markers on the seek bar are now small pin shapes (square head, pointed tip).

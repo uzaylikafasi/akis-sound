@@ -90,6 +90,21 @@ Most YouTube Music clients either copy the official app, ads and auto-generated 
 - Scrobbling to Last.fm and ListenBrainz, offline plays are sent later.
 - YouTube and YouTube Music links open straight in the app.
 
+### Themes
+- Eight color themes: Default, Ocean, Forest, Amethyst, Rose, Amber, Nord and Paper.
+- Default follows the system or stays dark or light, with an optional pure black mode.
+- Adaptive theme colors the app from the cover of the playing song.
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="33%"><img alt="Ocean theme" src="./.github/screenshots/theme-ocean.png"></td>
+      <td width="33%"><img alt="Rose theme" src="./.github/screenshots/theme-rose.png"></td>
+      <td width="33%"><img alt="Paper theme" src="./.github/screenshots/theme-paper.png"></td>
+    </tr>
+  </table>
+</div>
+
 ## More screenshots
 
 <div align="center">
